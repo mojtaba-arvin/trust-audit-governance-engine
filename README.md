@@ -1,4 +1,36 @@
-# GitHub Repository Bootstrap
+# GovernanceWeft
+
+**Status: owner-authorized shared-service repository — implementation and production readiness are not yet established.**
+
+GovernanceWeft provides reusable governance primitives for software systems: audit events, source provenance, authorization/policy hooks, human approvals, retention/deletion semantics, and model-governance references. Consumers retain domain-specific rules, UX, data ownership, and final decisions.
+
+## Core capability boundary
+
+1. **Audit events:** actor, action, target, time, reason, correlation, and integrity metadata.
+2. **Provenance:** source references, content hashes, model/version identifiers, and transformation lineage.
+3. **Authorization:** RBAC/ABAC hooks scoped by purpose, tenant, resource, and action.
+4. **Human approvals:** reviewer identity, decision, rationale, supporting evidence, and timestamps.
+5. **Retention:** retention schedules, legal holds, export, deletion propagation, and auditable outcomes.
+6. **Model governance:** model identity, evaluation status, confidence references, and change history.
+
+## Integration and security principles
+
+- Versioned APIs/events/SDKs; consumers do not share a database.
+- Tenant isolation and least-privilege authorization by default.
+- Append-only or tamper-evident audit semantics with verifiable integrity metadata.
+- Explicit retention, legal-hold, export, and deletion behavior.
+- Idempotent event ingestion, stable correlation IDs, replay controls, and documented failure behavior.
+- Consumer-owned policy decisions: shared primitives do not infer domain-specific compliance outcomes.
+
+## Adoption boundary
+
+The portfolio register lists planned consumers, not verified adopters. Establish consumer contracts and integration tests before claiming adoption or production readiness.
+
+**Non-claims:** GovernanceWeft does not certify regulatory compliance, provide legal advice, or replace a complete GRC platform. It does not own consumer-specific domain policy or final decisions.
+
+## Current implementation state
+
+This repository is being initialized from the approved Bootstrap template. The first engineering milestone is to establish the threat model, event schema, identity model, policy contract, and retention/deletion semantics before implementing a minimal audit/provenance vertical slice.
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
